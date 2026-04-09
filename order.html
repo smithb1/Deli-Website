@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Deli</title>
+
+    <!-- FONTS -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,500,600" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Cormorant:500,500i,700,700i" rel="stylesheet">
+    <script src="https://use.fontawesome.com/12442888a1.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header header-fixed">
+        <div class="logo-bar">
+            <a class="logo-text" href="index.html">The Deli</a>
+        </div>
+        <nav class="nav-bar">
+            <a href="order.html" class="nav-item">Order</a>
+            <a href="" class="nav-item">About</a>
+        </nav>
+    </header>
+
+    <!-- Order Form -->
+    <div class="main">
+        <div class="content-wrapper" id="order-form">
+            <form class="form" method="post" action="/save_order.php">
+                <h3>Build Your Order</h3>
+                <h6>Enter Your Name</h6>
+                <input type="text" name="username" id="username" class="text-input">
+                <h6>Enter Your Phone Number</h6>
+                <input type="tel" name="phone" id="phone" class="text-input">
+                <h6>Select Your Bread:</h6>
+                <div class="radio-group">
+                    <!-- Rye -->
+                    <input type="radio" name="bread" value="rye" id="white">
+                    <label for="rye">Rye</label>
+                    <!-- White -->
+                    <input type="radio" name="bread" value="white" id="white">
+                    <label for="white">White</label>
+                    <!-- Wheat -->
+                    <input type="radio" name="bread" value="wheat" id="wheat">
+                    <label for="wheat">Wheat</label>
+                    <!-- Italian -->
+                    <input type="radio" name="bread" value="italy" id="italy">
+                    <label for="italy">Italian</label>
+                    <!-- Gluten Free -->
+                    <input type="radio" name="bread" value="gluten-free" id="gluten-free">
+                    <label for="gluten-free">Gluten Free</label>
+                </div>
+                <h6>Select Your Meat:</h6>
+                <div class="radio-group">
+                    <!-- Turkey -->
+                    <input type="radio" name="meat" value="turkey" id="turkey">
+                    <label for="turkey">Turkey</label>
+                    <!-- Ham -->
+                    <input type="radio" name="meat" value="ham" id="ham">
+                    <label for="ham">Ham</label>
+                    <!-- Roast Beef -->
+                    <input type="radio" name="meat" value="roast-beef" id="roast-beef">
+                    <label for="roast-beef">Roast Beef</label>
+                    <!-- Pastrami -->
+                    <input type="radio" name="meat" value="pastrami" id="pastrami">
+                    <label for="pastrami">Pastrami</label>
+                    <!-- None -->
+                    <input type="radio" name="meat" value="no-meat" id="no-meat">
+                    <label for="no-meat">None</label>
+                </div>
+                <h6>Select Your Cheese:</h6>
+                <div class="radio-group">
+                    <!-- Provolone -->
+                    <input type="radio" name="cheese" value="provolone" id="provolone">
+                    <label for="provolone">Provolone</label>
+                    <!-- Swiss -->
+                    <input type="radio" name="cheese" value="swiss" id="swiss">
+                    <label for="swiss">Swiss</label>
+                    <!-- Cheddar -->
+                    <input type="radio" name="cheese" value="cheddar" id="cheddar">
+                    <label for="cheddar">Cheddar</label>
+                    <!-- None -->
+                    <input type="radio" name="cheese" value="no-cheese" id="no-cheese">
+                    <label for="no-cheese">None</label>
+                </div>
+                <h6>Select Your Extras</h6>
+                <div class="check-group">
+                    <!-- Bacon -->
+                    <input type="checkbox" name="bacon" value="bacon" id="bacon">
+                    <label for="bacon">Bacon</label>
+                    <!-- Romaine -->
+                    <input type="checkbox" name="romaine" value="romaine" id="romaine">
+                    <label for="romaine">Romaine</label>
+                    <!-- Spinach -->
+                    <input type="checkbox" name="spinach" value="spinach" id="spinach">
+                    <label for="spinach">Spinach</label>
+                    <!-- Green Pepper -->
+                    <input type="checkbox" name="greenPepper" value="green-pepper" id="green-pepper">
+                    <label for="green-pepper">Green Pepper</label>
+                    <!-- Banana Pepper -->
+                    <input type="checkbox" name="bananaPepper" value="banana-pepper" id="banana-pepper">
+                    <label for="banana-pepper">Banana Pepper</label>
+                    <!-- Onion -->
+                    <input type="checkbox" name="onion" value="onion" id="onion">
+                    <label for="onion">Onion</label>
+                    <!-- Tomato -->
+                    <input type="checkbox" name="tomato" value="tomato" id="tomato">
+                    <label for="tomato">Tomato</label>
+                </div>
+                <h6>Select Your Side:</h6>
+                <div class="radio-group">
+                    <!-- Chips -->
+                    <input type="radio" name="side" value="chips" id="chips">
+                    <label for="chips">Chips</label>
+                    <!-- Apple -->
+                    <input type="radio" name="side" value="apple" id="apple">
+                    <label for="apple">Apple</label>
+                    <!-- Orange -->
+                    <input type="radio" name="side" value="orange" id="orange">
+                    <label for="orange">Orange</label>
+                    <!-- None -->
+                    <input type="radio" name="side" value="no-side" id="no-side">
+                    <label for="no-side">None</label>
+                </div>
+                <input type="submit" class="btn-form" value="Place Your Order">
+            </form>
+        </div>
+    </div>
+
+</body>
+
+</html>
